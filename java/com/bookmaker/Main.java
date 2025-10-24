@@ -1,0 +1,2 @@
+package com.bookmaker;
+public class Main { public static void main(String[] args){ System.out.println("Bookmaker Java demo"); User u=new User("jankow",100); Player p=new Player("marek",80,2); VIPPlayer v=new VIPPlayer("vip",500,5); Admin a=new Admin("admin",0); System.out.println(u.getUsername()+" role="+u.getRole()); System.out.println(p.getUsername()+" role="+p.getRole()); System.out.println(v.getUsername()+" role="+v.getRole()); a.setBalance(u,200.0); System.out.println("u balance="+u.getBalance()); } }
